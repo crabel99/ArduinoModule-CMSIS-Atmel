@@ -29,7 +29,12 @@
 #ifndef _SAME_INCLUDED_
 #define _SAME_INCLUDED_
 
-#if defined (__SAME70J19__)
+/* SAME53/SAME54 series (Microchip DFP overlays) */
+#if defined(__SAME53N19A__) || defined(__SAME53N20A__) || defined(__SAME53J18A__) || defined(__SAME53J19A__) || defined(__SAME53J20A__)
+#include "same53/include/sam.h"
+#elif defined(__SAME54N19A__) || defined(__SAME54N20A__) || defined(__SAME54P19A__) || defined(__SAME54P20A__)
+#include "same54/include/sam.h"
+#elif defined(__SAME70J19__) || defined(__SAME70J20__) || defined(__SAME70J21__) || defined(__SAME70N19__) || defined(__SAME70N20__) || defined(__SAME70N21__) || defined(__SAME70Q19__) || defined(__SAME70Q20__) || defined(__SAME70Q21__)
 #include "same70/include/same70.h"
 #elif defined (__SAME70J20__)
 #include "same70/include/same70.h"

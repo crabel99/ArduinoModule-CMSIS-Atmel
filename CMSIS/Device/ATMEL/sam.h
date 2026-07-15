@@ -319,6 +319,9 @@
  * ----------------------------------------------------------------------------
  */
 
+/* SAME53/SAME54 series */
+#define SAME53_SERIES (part_is_defined(SAME53J18A) || part_is_defined(SAME53J19A) || part_is_defined(SAME53J20A) || part_is_defined(SAME53N19A) || part_is_defined(SAME53N20A))
+#define SAME54_SERIES (part_is_defined(SAME54N19A) || part_is_defined(SAME54N20A) || part_is_defined(SAME54P19A) || part_is_defined(SAME54P20A))
 /* SAME70 series */
 #define SAME70N1 ( \
     part_is_defined( SAME70N19 ) )
@@ -345,7 +348,7 @@
 #define SAME70_SERIES (SAME70N1 || SAME70N2 || SAME70J1 || SAME70J2 || SAME70Q1 || SAME70Q2)
 
 /* Entire SAME family */
-#define SAME_SERIES (SAME70_SERIES)
+#define SAME_SERIES (SAME53_SERIES || SAME54_SERIES || SAME70_SERIES)
 
 /*
  * ----------------------------------------------------------------------------
